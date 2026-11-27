@@ -38,7 +38,8 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'blog',
+    'rest_framework', # for building RESTful APIs(the most popular and widely used framework for building RESTful APIs in Django)
+    'blog'
 ]
 
 MIDDLEWARE = [
